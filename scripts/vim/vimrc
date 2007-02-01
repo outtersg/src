@@ -1,0 +1,40 @@
+autocmd BufReadPost *
+\ if line("'\"") > 0 && line("'\"") <= line("$") |
+\   exe "normal g`\"" |
+\ endif
+
+:set encoding=utf-8 fileencodings=utf-8,latin1
+:set shiftwidth=4
+:set tabstop=4
+:set autoindent
+:set showmatch
+:set incsearch
+:set matchtime=3
+:set fileformats=unix
+:set background=dark
+:set t_ti= t_te=
+:set backspace=2
+:set showmode
+:set ruler
+:syntax enable
+
+" Vieille ruse inspirée de <http://www.vmunix.com/vim/answ.html> pour ne pas
+" laisser au formateur automatique transformer toute première ligne blanche en
+" ligne vide (suppression de l'indentation): on filtre les caractères retour
+" pour les délivrer sous forme du retour suivi d'un X immédiatement effacé.
+" Ainsi le formateur ne reçoit pas de suite les deux retours qu'il attend de
+" pied ferme.
+" À FAIRE: ça doit pouvoir se configurer, un formateur, non?
+:inoremap <C-M> <C-M>X<C-H>
+:nnoremap o oX<C-H>
+:nnoremap O OX<C-H>
+
+" Va savoir pourquoi, green ça veut dire Shrek (vert et gras à la fois).
+" Couleurs ANSI: 1: rouge; 2: vert; 3: jaune; 4: bleu; 5: magenta; 6: cyan; 7: blanc
+highlight Comment ctermfg=green
+highlight Function ctermfg=1
+highlight Identifier ctermfg=6
+highlight PreProc ctermfg=4
+highlight Constant ctermfg=5
+highlight Statement ctermfg=3
+highlight Special ctermfg=7
