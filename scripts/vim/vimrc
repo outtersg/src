@@ -39,6 +39,8 @@ highlight Constant ctermfg=5
 highlight Statement ctermfg=3
 highlight Special ctermfg=7
 
+:so $HOME/.vimplist
+
 augroup lyphp
 	autocmd!
 	autocmd BufReadPre,FileReadPre *.ly.php source ~/src/scripts/vim/lyphp.vim
