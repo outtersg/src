@@ -3,7 +3,7 @@ autocmd BufReadPost *
 \   exe "normal g`\"" |
 \ endif
 
-:set encoding=utf-8 fileencodings=utf-8,latin1
+:set encoding=utf-8 fileencodings=utf-8,cp1252
 :set shiftwidth=4
 :set tabstop=4
 :set autoindent
