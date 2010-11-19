@@ -50,3 +50,7 @@ highlight Special ctermfg=7
 augroup lyphp
 	autocmd!
 	autocmd BufReadPre,FileReadPre *.ly.php source ~/src/scripts/vim/lyphp.vim
+
+augroup prix2
+	autocmd!
+	autocmd BufReadPre,FileReadPre prix2.csv source ~/src/scripts/vim/prix2.vim
