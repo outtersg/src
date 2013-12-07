@@ -38,12 +38,12 @@ autocmd BufReadPost *
 " Va savoir pourquoi, green ça veut dire Shrek (vert et gras à la fois).
 " Couleurs ANSI: 1: rouge; 2: vert; 3: jaune; 4: bleu; 5: magenta; 6: cyan; 7: blanc
 highlight Comment ctermfg=green
-highlight Function ctermfg=1
-highlight Identifier ctermfg=6
-highlight PreProc ctermfg=lightblue
-highlight Constant ctermfg=5
-highlight Statement ctermfg=3
-highlight Special ctermfg=7
+highlight Function ctermfg=red
+highlight Identifier ctermfg=cyan
+highlight PreProc ctermfg=blue
+highlight Constant ctermfg=magenta
+highlight Statement ctermfg=yellow
+highlight Special ctermfg=white
 
 :so $HOME/.vimplist
 
