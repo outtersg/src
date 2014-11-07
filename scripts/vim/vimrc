@@ -35,7 +35,8 @@ autocmd BufReadPost *
 :nmap <C-C><C-F> o<ESC>0C$f = fopen('/tmp/h', 'a');fwrite($f, ."\n");fclose($f);OA
 :imap <C-C><C-F> <ESC><C-C><C-F>
 
-" Va savoir pourquoi, green ça veut dire Shrek (vert et gras à la fois).
+" Les couleurs par nom désigne la variante claire (http://vim.wikia.com/wiki/Syntax_highlighting_in_xterm), par numéro la normale.
+" Sous Mac OS X, pour obtenir du vrai clair avec Terminal Colors, il faut cocher Couleurs claires et décocher Polices grasses.
 " Couleurs ANSI: 1: rouge; 2: vert; 3: jaune; 4: bleu; 5: magenta; 6: cyan; 7: blanc
 highlight Comment ctermfg=green
 highlight Function ctermfg=red
