@@ -18,6 +18,8 @@ autocmd BufReadPost *
 :set ruler
 :syntax enable
 
+:filetype on
+
 " Vieille ruse inspirée de <http://www.vmunix.com/vim/answ.html> pour ne pas
 " laisser au formateur automatique transformer toute première ligne blanche en
 " ligne vide (suppression de l'indentation): on filtre les caractères retour
