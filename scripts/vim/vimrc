@@ -32,7 +32,7 @@ autocmd BufReadPost *
 :nnoremap O OX<C-H>
 
 :inoremap <C-C><C-T> print_r(array_slice(debug_backtrace(), 0, 8));
-:nmap <C-C><C-D> o<ESC>0Cprint_r(array_map(create_function('$x', 'return $x["file"].":".$x["line"].": ".$x["function"];'), array_slice(debug_backtrace(), 0, 8)));
+:nmap <C-C><C-D> o<ESC>0Cprint_r(array_map(create_function('$x', 'return @$x["file"].":".@$x["line"].": ".$x["function"];'), array_slice(debug_backtrace(), 0, 8)));
 :imap <C-C><C-D> <ESC><C-C><C-D>
 :nmap <C-C><C-F> o<ESC>0C$f = fopen('/tmp/h', 'a');fwrite($f, ."\n");fclose($f);OA
 :imap <C-C><C-F> <ESC><C-C><C-F>
