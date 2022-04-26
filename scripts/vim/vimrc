@@ -12,6 +12,7 @@ autocmd BufReadPost *
 :set matchtime=3
 :set fileformats=unix
 :set background=dark
+" Argh, mon Mac réinstallé me pourrit les copier-coller, que je mette l'option suivante ou non: encore utile?
 :set t_ti= t_te=
 :set backspace=2
 :set showmode
