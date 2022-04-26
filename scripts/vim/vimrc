@@ -16,6 +16,7 @@ autocmd BufReadPost *
 :set backspace=2
 :set showmode
 :set ruler
+:set timeoutlen=200 " Millisecondes avant d'insérer un caractère (qui sinon pourrait se combiner avec le suivant).
 :syntax enable
 
 :filetype on
