@@ -40,6 +40,20 @@ autocmd BufReadPost *
 :imap <C-C><C-D> <ESC><C-C><C-D>
 :nmap <C-C><C-F> o<ESC>0C$f = fopen('/tmp/h', 'a');fwrite($f, ."\n");fclose($f);OA
 :imap <C-C><C-F> <ESC><C-C><C-F>
+:imap ^c ĉ
+:imap ^C Ĉ̂
+:imap ^m m̂
+:imap ^M M̂
+:imap ^q q̂
+:imap ^s ŝ
+:imap ^f f̂
+:imap ^h ĥ
+:imap ^= ≠
+:imap t° θ
+:imap oe œ
+" Sous Windows + PuTTY, certaines combinaisons Alt+xxx sont transmises en cp1252.
+:imap  …
+:imap  œ
 
 " Les couleurs par nom désigne la variante claire (http://vim.wikia.com/wiki/Syntax_highlighting_in_xterm), par numéro la normale.
 " Sous Mac OS X, pour obtenir du vrai clair avec Terminal Colors, il faut cocher Couleurs claires et décocher Polices grasses.
