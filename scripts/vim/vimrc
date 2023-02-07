@@ -58,6 +58,14 @@ autocmd BufReadPost *
 :imap  …
 :imap  œ
 
+" Pour se balader dans Vdebug: https://www.bugsnag.com/blog/tmux-and-vim
+" Pour Vdebug, les F2 et compagnie ne marchent pas dans tmux (https://github.com/vim-vdebug/vdebug/issues/427; début d'explication possible: https://unix.stackexchange.com/questions/520273/setting-xterm-keys-in-tmux-affects-shift-enter-in-vim).
+" Peut-être faudrait-il installer fixkey (https://github.com/drmikehenry/vim-fixkey/issues/7).
+" En attendant on branche en direct:
+:map [12~ :python3 debugger.step_over()<CR>
+:map [13~ :python3 debugger.step_into()<CR>
+:map [14~ :python3 debugger.step_out()<CR>
+
 " Les couleurs par nom désigne la variante claire (http://vim.wikia.com/wiki/Syntax_highlighting_in_xterm), par numéro la normale.
 " Sous Mac OS X, pour obtenir du vrai clair avec Terminal Colors, il faut cocher Couleurs claires et décocher Polices grasses.
 " Couleurs ANSI: 1: rouge; 2: vert; 3: jaune; 4: bleu; 5: magenta; 6: cyan; 7: blanc
