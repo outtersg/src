@@ -90,3 +90,7 @@ augroup lyphp
 augroup prix2
 	autocmd!
 	autocmd BufReadPre,FileReadPre prix2.csv source ~/src/scripts/vim/prix2.vim
+
+"au BufRead,BufNewFile *.twig set syntax=twig
+"au BufRead,BufNewFile *.twig set syntax=htmljinja
+au BufRead,BufNewFile ~/.ssh/config.* set syntax=sshconfig
