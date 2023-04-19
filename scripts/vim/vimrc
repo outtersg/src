@@ -93,4 +93,5 @@ augroup prix2
 
 "au BufRead,BufNewFile *.twig set syntax=twig
 "au BufRead,BufNewFile *.twig set syntax=htmljinja
+au BufRead,BufNewFile *.grouic set syntax=grouic
 au BufRead,BufNewFile ~/.ssh/config.* set syntax=sshconfig
