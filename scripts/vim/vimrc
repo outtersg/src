@@ -95,3 +95,5 @@ augroup prix2
 "au BufRead,BufNewFile *.twig set syntax=htmljinja
 au BufRead,BufNewFile *.grouic set syntax=grouic
 au BufRead,BufNewFile ~/.ssh/config.* set syntax=sshconfig
+" https://vi.stackexchange.com/a/38367/45395
+au BufRead,BufNewFile Notes* setfiletype Notes
