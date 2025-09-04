@@ -35,6 +35,9 @@ autocmd BufReadPost *
 :inoremap <C-M> <C-M>X<C-H>
 :nnoremap o oX<C-H>
 :nnoremap O OX<C-H>
+" Si j'ai 1 tabulation et 4 espaces, je veux 1 tabulation et 4
+" espaces, pas 2 tabulations (https://vi.stackexchange.com/q/19567/):
+set copyindent
 
 :inoremap <C-C><C-T> print_r(array_slice(debug_backtrace(), 0, 8));
 " t: entoure le mot sur lequel est le curseur (ou les n mots si précédé d'un nombre) de {{"<mot>"|trans}}
