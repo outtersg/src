@@ -56,6 +56,7 @@ set copyindent
 :imap ^h ĥ
 :imap ^= ≠
 :imap t° θ
+:imap T° θ
 :imap oe œ
 " Sous Windows + PuTTY, certaines combinaisons Alt+xxx sont transmises en cp1252.
 :imap  …
