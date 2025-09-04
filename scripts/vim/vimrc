@@ -72,15 +72,15 @@ set copyindent
 :map [13~ :python3 debugger.step_into()<CR>
 :map [14~ :python3 debugger.step_out()<CR>
 
-" Les couleurs par nom désigne la variante claire (http://vim.wikia.com/wiki/Syntax_highlighting_in_xterm), par numéro la normale.
+" Les couleurs par nom désignent la variante claire (http://vim.wikia.com/wiki/Syntax_highlighting_in_xterm), par numéro la normale.
 " Sous Mac OS X, pour obtenir du vrai clair avec Terminal Colors, il faut cocher Couleurs claires et décocher Polices grasses.
 " Couleurs ANSI: 1: rouge; 2: vert; 3: jaune; 4: bleu; 5: magenta; 6: cyan; 7: blanc
-highlight Comment ctermfg=green
+highlight Comment ctermfg=2
 highlight Function ctermfg=red
-highlight Identifier ctermfg=cyan
+highlight Identifier ctermfg=6
 highlight PreProc ctermfg=blue
 highlight Constant ctermfg=magenta
-highlight Statement ctermfg=yellow
+highlight Statement ctermfg=3
 highlight Special ctermfg=white
 
 let g:markdown_fenced_languages = [ 'sh' ]
