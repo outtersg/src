@@ -82,6 +82,8 @@ highlight PreProc ctermfg=blue
 highlight Constant ctermfg=magenta
 highlight Statement ctermfg=3
 highlight Special ctermfg=white
+highlight WarningMsg ctermfg=1
+highlight MoreMsg ctermfg=2
 
 let g:markdown_fenced_languages = [ 'sh' ]
 
