@@ -47,7 +47,7 @@ set copyindent
 :nmap <C-C><C-F> o<ESC>0C$f = fopen('/tmp/h', 'a');fwrite($f, ."\n");fclose($f);OA
 :imap <C-C><C-F> <ESC><C-C><C-F>
 :imap ^c ĉ
-:imap ^C Ĉ̂
+:imap ^C Ĉ
 :imap ^m m̂
 :imap ^M M̂
 :imap ^q q̂
