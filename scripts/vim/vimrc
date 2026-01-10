@@ -25,6 +25,11 @@ autocmd BufReadPost *
 
 :filetype on
 
+" https://vim.fandom.com/wiki/Modeline_magic
+" Mais ne marche pas sur mon ~/tmp/*.messages.*
+"set modeline
+"set modelines=5
+
 " Vieille ruse inspirée de <http://www.vmunix.com/vim/answ.html> pour ne pas
 " laisser au formateur automatique transformer toute première ligne blanche en
 " ligne vide (suppression de l'indentation): on filtre les caractères retour
