@@ -102,6 +102,10 @@ augroup prix2
 	autocmd!
 	autocmd BufReadPre,FileReadPre prix2.csv source ~/src/scripts/vim/prix2.vim
 
+augroup LinkedIn
+	autocmd!
+	autocmd BufReadPre,FileReadPre Pistes.txt source ~/src/scripts/vim/linkedin.vim
+
 "au BufRead,BufNewFile *.twig set syntax=twig
 "au BufRead,BufNewFile *.twig set syntax=htmljinja
 au BufRead,BufNewFile *.grouic set syntax=grouic
