@@ -74,9 +74,9 @@ set copyindent
 ":imap <C-Insert> <C-R><C-P>+
 ":imap <C-!> <C-R><C-P>+
 " Même pas avec https://github.com/tmux/tmux/issues/3907
-" Donc branchons Ctrl-B (juste à droite du Ctrl-V):
-:imap <C-B> <C-R><C-P>+
-:nmap <C-B> "+p
+" Donc branchons Ctrl-C Ctrl-S (Coller Souris)
+:imap <C-C><C-S> <C-R><C-P>+
+:nmap <C-C><C-S> "+p
 
 " Pour se balader dans Vdebug: https://www.bugsnag.com/blog/tmux-and-vim
 " Pour Vdebug, les F2 et compagnie ne marchent pas dans tmux (https://github.com/vim-vdebug/vdebug/issues/427; début d'explication possible: https://unix.stackexchange.com/questions/520273/setting-xterm-keys-in-tmux-affects-shift-enter-in-vim).
