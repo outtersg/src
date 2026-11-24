@@ -51,6 +51,10 @@ set copyindent
 :imap <C-C><C-D> <ESC><C-C><C-D>
 :nmap <C-C><C-F> o<ESC>0C$f = fopen('/tmp/h', 'a');fwrite($f, ."\n");fclose($f);OA
 :imap <C-C><C-F> <ESC><C-C><C-F>
+:nmap <C-C><C-P> o<ESC>0Cfprintf(STDERR, "<C-V>[33m%s<C-V>[0m\n", );hi
+:imap <C-C><C-P> <ESC><C-C><C-P>
+:nmap <C-C><C-P><C-P> <C-C><C-P>print_r(, true)<ESC>hhhhhhi
+:imap <C-C><C-P><C-P> <ESC><C-C><C-P><C-P>
 :imap ^c ĉ
 :imap ^C Ĉ
 :imap ^m m̂
